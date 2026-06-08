@@ -1,0 +1,4 @@
+python-telegram-bot==20.6
+quart==0.18.3
+httpx==0.24.1
+gunicorn==20.1.0
